@@ -40,7 +40,7 @@ class NumberSep{
         if(rev==n){
           System.out.println("its a palendrome number");
         }else{
-          System.out.println("its not a palendrom number");
+          System.out.println("Vishal");
         }
 
 

@@ -8,7 +8,7 @@ public class Pattern {
 
         // for (int i = 1; i <= n; i++) {
 
-        //     // printing spaces
+        //     // printing spacesddd
         //     for (int j = 1; j <= n - i; j++) {
         //         System.out.print(" ");
         //     }
